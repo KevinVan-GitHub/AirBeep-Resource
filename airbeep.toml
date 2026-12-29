@@ -1,0 +1,19 @@
+[github]
+repo = "LinkPass888/AirBeep"
+
+[source]
+name = "AirBeep"
+description = "AirBeep 源"
+
+[app]
+name = "AirBeep"
+bundle_identifier = "com.linkpass888.airbeep"
+developer_name = "LinkPass888"
+subtitle = "AirBeep"
+description = "AirBeep"
+min_os_version = "15.0"
+
+[versions]
+strip_v_prefix = true
+include_prereleases = false
+asset_pattern = "^AirBeep.*\\.ipa$"
